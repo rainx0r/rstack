@@ -22,6 +22,19 @@ My personal stack of agent skills for AI research. This is opinionated and speci
 /plugin install rstack@rainx0r
 ```
 
+### Codex
+
+```bash
+codex plugin marketplace add rainx0r/rstack
+codex plugin add rstack@rainx0r
+```
+
+### Antigravity
+
+```bash
+agy plugin install https://github.com/rainx0r/rstack
+```
+
 ## Usage
 
 ```
